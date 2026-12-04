@@ -1,6 +1,6 @@
 import os,sys,json,uuid,requests
 SITE=sys.argv[1]; A='1da487b47af9cc9e119577166f5142e8'; P='bat-equipment'
-CT={'.jpg':'image/jpeg','.png':'image/png','.gif':'image/gif','.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.ico':'image/x-icon','.webp':'image/webp'}
+CT={'.jpg':'image/jpeg','.png':'image/png','.gif':'image/gif','.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.ico':'image/x-icon','.webp':'image/webp','.mp4':'video/mp4'}
 files={}
 for root,ds,fs in os.walk(SITE):
     ds[:]=[d for d in ds if not d.startswith('.') and d!='tools']
@@ -23,7 +23,13 @@ export default {{ async fetch(req) {{
   const hit=R[p]||R[p+'/index.html']||R[p+'.html'];
   if(!hit) return new Response('Not found',{{status:404,headers:{{'cache-control':'no-store'}}}});
   const img=!hit[1].startsWith('text/');
-  return new Response(hit[0],{{headers:{{'content-type':hit[1],'cache-control':img?'public, max-age=31536000, immutable':'public, max-age=0, must-revalidate'}}}});
+  const h={{'content-type':hit[1],'accept-ranges':'bytes','cache-control':img?'public, max-age=31536000, immutable':'public, max-age=0, must-revalidate'}};
+  const body=hit[0], len=body.byteLength, r=req.headers.get('range');
+  const m=r&&/bytes=([0-9]*)-([0-9]*)/.exec(r);
+  if(m){{let a=m[1]===''?Math.max(0,len-parseInt(m[2])):parseInt(m[1]);let b=(m[1]!==''&&m[2]!=='')?Math.min(parseInt(m[2]),len-1):len-1;
+    if(isNaN(a)||a>=len||a>b) return new Response(null,{{status:416,headers:{{'content-range':'bytes */'+len}}}});
+    h['content-range']='bytes '+a+'-'+b+'/'+len; return new Response(body.slice(a,b+1),{{status:206,headers:h}});}}
+  return new Response(body,{{headers:h}});
 }} }};
 '''
 b=str(uuid.uuid4())
