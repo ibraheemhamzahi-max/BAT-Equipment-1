@@ -21,7 +21,7 @@ export default {{ async fetch(req) {{
   let p=decodeURIComponent(new URL(req.url).pathname);
   if(p.endsWith('/')) p+='index.html';
   const hit=R[p]||R[p+'/index.html']||R[p+'.html'];
-  if(!hit) return new Response('Not found',{{status:404}});
+  if(!hit) return new Response('Not found',{{status:404,headers:{{'cache-control':'no-store'}}}});
   const img=!hit[1].startsWith('text/');
   return new Response(hit[0],{{headers:{{'content-type':hit[1],'cache-control':img?'public, max-age=31536000, immutable':'public, max-age=0, must-revalidate'}}}});
 }} }};
