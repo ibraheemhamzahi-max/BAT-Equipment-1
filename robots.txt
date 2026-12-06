@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bat-uae.com/sitemap.xml
