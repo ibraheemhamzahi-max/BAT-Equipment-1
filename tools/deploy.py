@@ -1,6 +1,6 @@
 import os,sys,json,uuid,requests
-SITE=sys.argv[1]; A='1da487b47af9cc9e119577166f5142e8'; P='bat-equipment'
-CT={'.jpg':'image/jpeg','.png':'image/png','.gif':'image/gif','.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.ico':'image/x-icon','.webp':'image/webp','.mp4':'video/mp4','.txt':'text/plain; charset=utf-8','.xml':'application/xml'}
+SITE=sys.argv[1]; import subprocess; subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'gen_seo.py'),SITE],check=True); A='1da487b47af9cc9e119577166f5142e8'; P='bat-equipment'
+CT={'.jpg':'image/jpeg','.png':'image/png','.gif':'image/gif','.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.ico':'image/x-icon','.webp':'image/webp','.mp4':'video/mp4','.txt':'text/plain; charset=utf-8','.xml':'application/xml','.json':'application/json; charset=utf-8'}
 files={}
 for root,ds,fs in os.walk(SITE):
     ds[:]=[d for d in ds if not d.startswith('.') and d!='tools']
@@ -22,7 +22,7 @@ export default {{ async fetch(req) {{
   if(p.endsWith('/')) p+='index.html';
   const hit=R[p]||R[p+'/index.html']||R[p+'.html'];
   if(!hit) return new Response('Not found',{{status:404,headers:{{'cache-control':'no-store'}}}});
-  const img=!hit[1].startsWith('text/')&&!hit[1].includes('xml');
+  const img=!hit[1].startsWith('text/')&&!hit[1].includes('xml')&&!hit[1].includes('json');
   const h={{'content-type':hit[1],'accept-ranges':'bytes','cache-control':img?'public, max-age=31536000, immutable':'public, max-age=0, must-revalidate'}};
   const body=hit[0], len=body.byteLength, r=req.headers.get('range');
   const m=r&&/bytes=([0-9]*)-([0-9]*)/.exec(r);

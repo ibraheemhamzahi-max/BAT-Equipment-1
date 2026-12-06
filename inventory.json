@@ -1,0 +1,299 @@
+{
+ "company": "BAT Construction Equipment Trading",
+ "company_ar": "بي إيه تي لتجارة معدات البناء",
+ "location": "Dubai, UAE",
+ "whatsapp": "+971 56 556 6680",
+ "phone_de": "+49 176 81178782",
+ "email": "bat.used.equipment@gmail.com",
+ "website": "https://bat-uae.com/",
+ "updated": "2026-12-06",
+ "machines": [
+  {
+   "name": "XCMG XR240E – 2024",
+   "url": "https://bat-uae.com/equipment/xcmg-xr240e-2024/",
+   "category": "Piling rigs (rotary drilling rigs)",
+   "type": "Rotary drilling rig",
+   "brand": "XCMG",
+   "year": "2024",
+   "availability": "for sale",
+   "new": false,
+   "specs": {
+    "Manufacturer": "XCMG",
+    "Model": "XR240E",
+    "Year": "August 2024",
+    "Working hours": "Approx. 2,000 hours"
+   },
+   "price": "on request",
+   "photos": [
+    "https://bat-uae.com/img/565cff0813b9.jpg",
+    "https://bat-uae.com/img/51388ccc78a7.jpg",
+    "https://bat-uae.com/img/876f9caecc2c.jpg",
+    "https://bat-uae.com/img/3b311f7d8d21.jpg",
+    "https://bat-uae.com/img/575e00e6b313.jpg",
+    "https://bat-uae.com/img/b531a3c4bff1.jpg",
+    "https://bat-uae.com/img/e46e595e0768.jpg",
+    "https://bat-uae.com/img/969d268215a3.jpg",
+    "https://bat-uae.com/img/9fa668bdc936.jpg",
+    "https://bat-uae.com/img/e8ec187e297b.jpg",
+    "https://bat-uae.com/img/5d5da6d3ae65.jpg",
+    "https://bat-uae.com/img/5fdb487d1052.jpg",
+    "https://bat-uae.com/img/62b884b33d78.jpg",
+    "https://bat-uae.com/img/4e2ac87a8557.jpg",
+    "https://bat-uae.com/img/eda7a4dc687f.jpg",
+    "https://bat-uae.com/img/c016a5947cbd.jpg",
+    "https://bat-uae.com/img/2e5e1cf9bc96.jpg",
+    "https://bat-uae.com/img/559d29cfd4c9.jpg",
+    "https://bat-uae.com/img/8a58c27bb7cb.jpg"
+   ]
+  },
+  {
+   "name": "SANY SR155 – 2020",
+   "url": "https://bat-uae.com/equipment/sany-sr155-2020/",
+   "category": "Piling rigs (rotary drilling rigs)",
+   "type": "Rotary drilling rig",
+   "brand": "SANY",
+   "year": "2020",
+   "availability": "for sale & for rent",
+   "new": false,
+   "specs": {
+    "Year": "2020",
+    "Working hours": "4,200",
+    "Condition": "Very good",
+    "Location": "Dubai"
+   },
+   "price": "on request",
+   "photos": [
+    "https://bat-uae.com/img/9733aaec3677.jpg",
+    "https://bat-uae.com/img/38115e68de9d.jpg",
+    "https://bat-uae.com/img/9f264d28de0d.jpg",
+    "https://bat-uae.com/img/d13fa72c6980.jpg",
+    "https://bat-uae.com/img/fa2389cb5282.jpg",
+    "https://bat-uae.com/img/6226f0ac5b72.jpg",
+    "https://bat-uae.com/img/5aae5bfe4358.jpg",
+    "https://bat-uae.com/img/1e10ce18e4e5.jpg",
+    "https://bat-uae.com/img/abcd1dbc2dec.jpg"
+   ]
+  },
+  {
+   "name": "BAUER BG 26 – 2018",
+   "url": "https://bat-uae.com/equipment/bauer-bg-26-2018/",
+   "category": "Piling rigs (rotary drilling rigs)",
+   "type": "Rotary drilling rig",
+   "brand": "BAUER",
+   "year": "2018",
+   "availability": "for sale",
+   "new": false,
+   "specs": {
+    "Year": "2018",
+    "Manufacturer": "BAUER",
+    "Model": "BG 26",
+    "Working hours": "6,000+ hours"
+   },
+   "price": "on request",
+   "photos": [
+    "https://bat-uae.com/img/854bed217d4c.jpg",
+    "https://bat-uae.com/img/0688d63adb47.jpg",
+    "https://bat-uae.com/img/e884b2c6a145.jpg",
+    "https://bat-uae.com/img/c41122c552d9.jpg",
+    "https://bat-uae.com/img/059b6168ee1c.jpg",
+    "https://bat-uae.com/img/ee6fa696e0d3.jpg",
+    "https://bat-uae.com/img/031bb5dd47a2.jpg"
+   ]
+  },
+  {
+   "name": "XCMG XR240E – 2022",
+   "url": "https://bat-uae.com/equipment/xcmg-xr240e-2022/",
+   "category": "Piling rigs (rotary drilling rigs)",
+   "type": "Rotary drilling rig",
+   "brand": "XCMG",
+   "year": "2022",
+   "availability": "for sale & for rent",
+   "new": false,
+   "specs": {
+    "Manufacturer": "XCMG",
+    "Model": "XR240E",
+    "Year": "2022",
+    "Max. drilling depth": "56 m",
+    "Location": "Dubai"
+   },
+   "price": "on request",
+   "photos": [
+    "https://bat-uae.com/img/198399c3a8c7.jpg",
+    "https://bat-uae.com/img/8ed093688015.jpg",
+    "https://bat-uae.com/img/7642761c4e32.jpg",
+    "https://bat-uae.com/img/dbf1bf9d5b1a.jpg",
+    "https://bat-uae.com/img/1732b90a8075.jpg",
+    "https://bat-uae.com/img/17aeeac1a154.jpg",
+    "https://bat-uae.com/img/0143f17c5a90.jpg",
+    "https://bat-uae.com/img/188bef5863d7.jpg",
+    "https://bat-uae.com/img/965f88dd15d9.jpg",
+    "https://bat-uae.com/img/33e5186769b8.jpg",
+    "https://bat-uae.com/img/6ff3f9f983c9.jpg",
+    "https://bat-uae.com/img/b90fa6b2d807.jpg",
+    "https://bat-uae.com/img/75f1addc797c.jpg",
+    "https://bat-uae.com/img/1bf1ca4f6d4f.jpg"
+   ]
+  },
+  {
+   "name": "SANY SCC600A-6 – 2021",
+   "url": "https://bat-uae.com/equipment/sany-scc600a-6-2021/",
+   "category": "Crawler cranes",
+   "type": "Crawler crane",
+   "brand": "SANY",
+   "year": "2021",
+   "availability": "for sale & for rent",
+   "new": false,
+   "specs": {
+    "Model": "SCC600A-6",
+    "Year": "2021",
+    "Working hours": "6,000",
+    "Boom length": "43 m",
+    "Condition": "Very clean",
+    "Location": "Dubai"
+   },
+   "price": "on request",
+   "photos": [
+    "https://bat-uae.com/img/95cb69283ef3a.jpg",
+    "https://bat-uae.com/img/039bea33fa64.jpg",
+    "https://bat-uae.com/img/bd9227165d7c.jpg",
+    "https://bat-uae.com/img/3f27916a11b5.jpg",
+    "https://bat-uae.com/img/83a4f2268a71.jpg",
+    "https://bat-uae.com/img/f8a9b1776b3a.jpg"
+   ]
+  },
+  {
+   "name": "SANY SCC750A-6 – 2022",
+   "url": "https://bat-uae.com/equipment/sany-scc750a-6-2022/",
+   "category": "Crawler cranes",
+   "type": "Crawler crane",
+   "brand": "SANY",
+   "year": "2022",
+   "availability": "for sale & for rent",
+   "new": false,
+   "specs": {
+    "Model": "SCC750A-6",
+    "Year": "November 2022",
+    "Working hours": "Approx. 2,000",
+    "Boom length": "52 m",
+    "Condition": "Very clean",
+    "Location": "Dubai"
+   },
+   "price": "on request",
+   "photos": [
+    "https://bat-uae.com/img/dc98b3458bb4.jpg",
+    "https://bat-uae.com/img/28e193a1b01d.jpg",
+    "https://bat-uae.com/img/aac113364108.jpg"
+   ]
+  },
+  {
+   "name": "SANY SCC850A-8 – 2026",
+   "url": "https://bat-uae.com/equipment/sany-scc850a-8-2026/",
+   "category": "Crawler cranes",
+   "type": "85-ton crawler crane",
+   "brand": "SANY",
+   "year": "2026",
+   "availability": "for sale & for rent",
+   "new": true,
+   "specs": {
+    "Model": "SCC850A-8",
+    "Max. lifting capacity": "85 t",
+    "Year": "2026",
+    "Working hours": "0",
+    "Boom length": "45 m",
+    "Engine": "Weichai – 221 kW",
+    "Condition": "New – zero hours",
+    "Location": "Dubai"
+   },
+   "price": "on request",
+   "photos": [
+    "https://bat-uae.com/img/4766e981d93d.jpg",
+    "https://bat-uae.com/img/85354d166468.jpg",
+    "https://bat-uae.com/img/720a4e9d0912.jpg",
+    "https://bat-uae.com/img/cb3622077e9a.jpg",
+    "https://bat-uae.com/img/3fcdf2ce2d0f.jpg",
+    "https://bat-uae.com/img/a5fdcec344d2.jpg",
+    "https://bat-uae.com/img/9efbc1bab67f.jpg",
+    "https://bat-uae.com/img/8e84ea569369.jpg",
+    "https://bat-uae.com/img/41efa91fc2c4.jpg"
+   ]
+  },
+  {
+   "name": "SANY SCC600A-7 – 2022",
+   "url": "https://bat-uae.com/equipment/sany-scc600a-7-2022/",
+   "category": "Crawler cranes",
+   "type": "60-ton crawler crane",
+   "brand": "SANY",
+   "year": "2022",
+   "availability": "for sale & for rent",
+   "new": false,
+   "specs": {
+    "Model": "SCC600A-7",
+    "Max. lifting capacity": "60 t",
+    "Year": "2022",
+    "Working hours": "3,992",
+    "Boom length": "43 m"
+   },
+   "price": "on request",
+   "photos": [
+    "https://bat-uae.com/img/1c81b6a014bb.jpg",
+    "https://bat-uae.com/img/8faf7e3bd06b.jpg",
+    "https://bat-uae.com/img/a21ce2d3e4fa.jpg",
+    "https://bat-uae.com/img/669b324da192.jpg",
+    "https://bat-uae.com/img/f3da21caf9cc.jpg",
+    "https://bat-uae.com/img/1121a8028a57.jpg"
+   ]
+  },
+  {
+   "name": "SANY SCC1100A-8 – 2026",
+   "url": "https://bat-uae.com/equipment/sany-scc1100a-8-2026/",
+   "category": "Crawler cranes",
+   "type": "110-ton crawler crane",
+   "brand": "SANY",
+   "year": "2026",
+   "availability": "for sale",
+   "new": true,
+   "specs": {
+    "Model": "SCC1100A-8",
+    "Max. lifting capacity": "110 t",
+    "Year": "2026",
+    "Working hours": "0",
+    "Boom length": "47 m",
+    "Engine": "Weichai WP8G300E440 – 221 kW",
+    "Condition": "New – zero hours"
+   },
+   "price": "on request",
+   "photos": [
+    "https://bat-uae.com/img/fcc6952bfc85.jpg",
+    "https://bat-uae.com/img/385c24372740.jpg",
+    "https://bat-uae.com/img/d9ebed004b5a.jpg"
+   ]
+  },
+  {
+   "name": "Zoomlion ZRG19H – 2026",
+   "url": "https://bat-uae.com/equipment/zoomlion-zrg19h-2026/",
+   "category": "Pile driving equipment",
+   "type": "Multifunctional piling rig",
+   "brand": "Zoomlion",
+   "year": "2026",
+   "availability": "for sale",
+   "new": true,
+   "specs": {
+    "Model": "ZRG19H",
+    "Manufacturer": "Zoomlion",
+    "Year": "2026",
+    "Working hours": "0",
+    "Max. excitation force": "1500 kN",
+    "Engine power": "565 kW",
+    "Max. pile length": "19 m",
+    "Operating weight": "76 t",
+    "Condition": "New – zero hours"
+   },
+   "price": "on request",
+   "photos": [
+    "https://bat-uae.com/img/e931e2eaaffa.jpg",
+    "https://bat-uae.com/img/9d6ed3b563e0.jpg",
+    "https://bat-uae.com/img/33daf5f00c55.jpg"
+   ]
+  }
+ ]
+}
